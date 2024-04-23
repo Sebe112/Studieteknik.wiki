@@ -1,1 +1,1 @@
-![Målpind](Målpind.png)
+![Målpind](Målpind.PNG)
