@@ -14,3 +14,5 @@
 * [Lists1](https://github.com/Sebe112/Studieteknik/blob/main/l1.PNG)
 * [Lists2](https://github.com/Sebe112/Studieteknik/blob/main/l2.PNG)
 * [Paragraphs](https://github.com/Sebe112/Studieteknik/blob/main/nr66.PNG)
+
+[My board](https://github.com/users/Sebe112/projects/2/views/1)
