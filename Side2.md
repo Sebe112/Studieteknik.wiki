@@ -1,1 +1,1 @@
-![Målpind](Målpind.PNG)
+![Målpind](https://github.com/Sebe112/Studieteknik/blob/main/M%C3%A5lpind.PNG)
