@@ -16,3 +16,11 @@
 * [Paragraphs](https://github.com/Sebe112/Studieteknik/blob/main/nr66.PNG)
 
 [My board](https://github.com/users/Sebe112/projects/2/views/1)
+
+Softwareudviklingsmodeller:
+
+* Øvelse 1
+
+  * sc1
+  * sc2
+  * sc3
