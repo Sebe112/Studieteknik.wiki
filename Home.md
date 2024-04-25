@@ -24,6 +24,7 @@ Softwareudviklingsmodeller:
   * Vandfaldsmodelen da agile ville koste for meget.
   * Man ville nok vælge agile så man kan teste med spillerne og lave ændringer ud fra det.
   * Siden vi er ligeglade med brugeren kan vi lige så godt bruge vandfaldsmodellen til at gøre det nemmere og hurtigere for os.
+Hvis man tænkte på brugeren ville det skulle være agile
 
 * Øvelse 2
   
