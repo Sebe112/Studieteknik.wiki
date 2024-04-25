@@ -21,12 +21,12 @@ Softwareudviklingsmodeller:
 
 * Øvelse 1
 
-  * Agile er nok det mest sikre valg så man kan komme tilbage og lave ændringer hvis firmaget skulle have brug for det
+  * Agile er nok det mest sikre valg så man kan komme tilbage og lave ændringer hvis firmaget skulle have brug for det.
   * Man ville nok vælge agile så man kan teste med spillerne og lave ændringer ud fra det.
-  * Siden vi er ligeglade med brugeren kan vi lige så godt bruge vandfaldsmodellen til at gøre det nemmere og hurtigere for os
+  * Siden vi er ligeglade med brugeren kan vi lige så godt bruge vandfaldsmodellen til at gøre det nemmere og hurtigere for os.
 
 * Øvelse 2
   
-  * 
-  * 
-  * 
+  * Lean prøver at fjerne tidspild og give brugere værdi hurtigt der bliver også ofte brugt Kanban. Der er et stort fokus på produktet og mindre fokus på folk.
+  * Crystal er mere frit med guidelines og har en støre fokus på folkene der laver det. Der bliver også gået meget op i kvalitet og unikhed.
+  * Andre agile metoder kunne være Scrum eller Kanban board.
