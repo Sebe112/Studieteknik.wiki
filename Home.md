@@ -21,7 +21,7 @@ Softwareudviklingsmodeller:
 
 * Øvelse 1
 
-  * Agile er nok det mest sikre valg så man kan komme tilbage og lave ændringer hvis firmaget skulle have brug for det.
+  * Vandfaldsmodelen da agile ville koste for meget.
   * Man ville nok vælge agile så man kan teste med spillerne og lave ændringer ud fra det.
   * Siden vi er ligeglade med brugeren kan vi lige så godt bruge vandfaldsmodellen til at gøre det nemmere og hurtigere for os.
 
