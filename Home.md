@@ -29,4 +29,4 @@ Softwareudviklingsmodeller:
   
   * Lean prøver at fjerne tidspild og give brugere værdi hurtigt der bliver også ofte brugt Kanban. Der er et stort fokus på produktet og mindre fokus på folk.
   * Crystal er mere frit med guidelines og har en støre fokus på folkene der laver det. Der bliver også gået meget op i kvalitet og unikhed.
-  * Andre agile metoder kunne være Scrum, Kanban, Feature-Driven Development(FDD) eller Dynamic Systems Development Method (DSDM) .
+  * Andre agile metoder kunne være Scrum, Kanban, Feature-Driven Development(FDD) eller Dynamic Systems Development Method (DSDM).
