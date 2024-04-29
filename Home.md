@@ -44,11 +44,13 @@ Mockup:
 Prototype:
 ![Prototype](https://github.com/Sebe112/Studieteknik/blob/main/Prototype.PNG)
 
-Backlog
+Backlog:
+Produkt Backlog:
 [Produkt Backlog](https://github.com/users/Sebe112/projects/3)
+Sprint Backlog
 [Sprint Backlog](https://github.com/Sebe112/Studieteknik/blob/main/Backlog.PNG)
 
-Userstories
+Userstories:
 **Sprint board punkt Forbind til database:**
 Brugeren starter programmet op
 Programmet Konnekter selv til databasen
