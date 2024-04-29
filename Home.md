@@ -58,11 +58,15 @@ Userstories:
 **Sprint board punkt Forbind til database:**
 
 Brugeren starter programmet op
+
 Programmet Konnekter selv til databasen
+
 Brugeren kan få dataen vist via programmet
 
 **Sprint board punkt Opret API end point til oprettelse af Data:**
 
 Brugeren starter programmet op
+
 Programmet Konnekter selv til databasen og opretter API end point til oprettelse af Data
+
 Brugeren kan få dataen vist via programmet
