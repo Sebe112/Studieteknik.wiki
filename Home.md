@@ -74,4 +74,4 @@ Brugeren kan få dataen vist via programmet
 Raportskrivning:
 
 * [Forside](https://github.com/Sebe112/Studieteknik/blob/main/Rapport_Forside.pdf)
-* Rapport (Valg af overskrifter)
+* [Rapport (Valg af overskrifter)](https://github.com/Sebe112/Studieteknik/blob/main/Rapport__Valg_af_overskrifter_.pdf)
