@@ -33,6 +33,7 @@ Hvis man tænkte på brugeren ville det skulle være agile
   * Andre agile metoder kunne være Scrum, Kanban, Feature-Driven Development(FDD) eller Dynamic Systems Development Method (DSDM).
 
 Use case:
+
 ![Use case](https://github.com/Sebe112/Studieteknik/blob/main/Use%20Case.PNG)
 
 Wireframe:
