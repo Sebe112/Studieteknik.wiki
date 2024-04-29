@@ -50,7 +50,7 @@ Backlog:
 Produkt Backlog:
 [Produkt Backlog](https://github.com/Sebe112/Studieteknik/blob/main/Backlog.PNG)
 
-Sprint Backlog 
+Sprint Backlog:
 [Sprint Backlog](https://github.com/users/Sebe112/projects/3)
 
 Userstories:
