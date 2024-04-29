@@ -70,3 +70,8 @@ Brugeren starter programmet op
 Programmet Konnekter selv til databasen og opretter API end point til oprettelse af Data
 
 Brugeren kan få dataen vist via programmet
+
+Raportskrivning:
+
+* [Forside](https://github.com/Sebe112/Studieteknik/blob/main/Rapport_Forside.pdf)
+* Rapport (Valg af overskrifter)
